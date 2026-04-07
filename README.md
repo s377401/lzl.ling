@@ -1,0 +1,2 @@
+# lzl.ling
+for Gemini
